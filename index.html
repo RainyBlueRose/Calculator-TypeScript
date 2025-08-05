@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="module" src="src/main.ts"></script>
+</head>
+
+<body class="bg-gray-200">
+  <div class="container bg-white m-6 p-6 mx-auto w-[300px] shadow-[5px_5px_0_#f4005c] space-y-6 rounded-lg">
+    <!--หัวข้อเครื่องคิดเลข-->
+    <div>
+      <p class="text-center font-semibold text-xl"> เครื่องคิดเลข </p>
+    </div>
+    <!--textbox อันที่ 1-->
+    <div class="space-y-1">
+      <p class="font-semibold shadow">เลขที่ 1 </p>
+      <input id="First-Element" type="text"
+        class="border border-black border-[2px] w-full p-1 font-semibold hover:shadow-[5px_5px_0_#f4005c] transition outline-none">
+    </div>
+    <!--textbox อันที่ 2-->
+    <div class="space-y-1">
+      <p class="font-semibold shadow"> เลขที่ 2 </p>
+      <input id="Second-Element" type="text"
+        class="border border-black border-[2px] w-full p-1 font-semibold hover:shadow-[5px_5px_0_#f4005c] transition outline-none">
+    </div>
+    <!--radio button ของการดำเนินการ บวก ลบ คูณ หาร-->
+    <div class="flex space-x-3">
+      <!--บวก-->
+      <div>
+        <input type="radio" name="operation"
+          class="appearance-none w-4 h-4 border-2 border-[#000000] rounded-full checked:bg-[#f4005c] checked:shadow-[inset_0_0_0_2px_white]"
+          value="add">
+        <label class="text-lg font-semibold"> บวก </label>
+      </div>
+      <!--ลบ-->
+      <div>
+        <input type="radio" name="operation"
+          class="appearance-none w-4 h-4 border-2 border-[#000000] rounded-full checked:bg-[#f4005c] checked:shadow-[inset_0_0_0_2px_white]"
+          value="subtract">
+        <label class="text-lg font-semibold"> ลบ </label>
+      </div>
+      <!--คูณ-->
+      <div>
+        <input type="radio" name="operation"
+          class="appearance-none w-4 h-4 border-2 border-[#000000] rounded-full checked:bg-[#f4005c] checked:shadow-[inset_0_0_0_2px_white]"
+          value="multiply">
+        <label class="text-lg font-semibold"> คูณ </label>
+      </div>
+      <!--หาร-->
+      <div>
+        <input type="radio" name="operation"
+          class="appearance-none w-4 h-4 border-2 border-[#000000] rounded-full checked:bg-[#f4005c] checked:shadow-[inset_0_0_0_2px_white]"
+          value="divide">
+        <label class="text-lg font-semibold"> หาร </label>
+      </div>
+    </div>
+    <!--ปุ่มสั่งคำนวณ-->
+    <div>
+      <button id="Cal-Button" type="button"
+        class="border border-black border-[2px] w-full bg-red-500 text-white p-1 hover:shadow-[5px_5px_0_#000000] transition">
+        คำนวณ </button>
+    </div>
+    <!--ส่วนแสดงผลลัพธ์-->
+    <div>
+      <p class="text-center font-semibold text-xl"> ผลลัพธ์ </p>
+      <p id="Answer" class="text-center font-semibold text-xl"></p>
+    </div>
+  </div>
+</body>
+
+</html>
